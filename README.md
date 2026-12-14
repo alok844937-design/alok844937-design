@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Alok
 
-<!--
-**alok844937-design/alok844937-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer at IIT Patna (CS and Data Analytics).
+I build FastAPI backends, data dashboards and automation scripts.
 
-Here are some ideas to get you started:
+## Open source
+- Core Team member at [Oppia](https://github.com/oppia/oppia)
+- 22 merged PRs across Angular, TypeScript and Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Python, FastAPI, PostgreSQL, Pandas, NumPy, TypeScript, Angular
+
+## Projects
+Building new projects this month. Links coming soon.
+
+## Contact
+- Email: alok844937@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alok-8a760a37a
